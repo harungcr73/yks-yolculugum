@@ -1,11 +1,655 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>YKS Yolculuğum — Destek</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head><body><main>
-<header><img src="icon.png" alt=""><div><h1>YKS Yolculuğum</h1><small>Destek ve sık sorulanlar</small></div></header>
-<nav><a href="index.html">Destek</a><a href="gizlilik.html">Gizlilik</a><a href="hesap-silme.html">Hesap silme</a></nav>
-<div class="card">Sorun mu var, öneri mi? <a href="mailto:harunge53@gmail.com">harunge53@gmail.com</a> — genelde 2 iş günü içinde dönüyoruz.</div>
-<h2>Verilerim nerede?</h2><p>Planın, denemelerin ve notların telefonunda saklanır. Telefonu değiştirmeden önce <b>Ayarlar → Verilerim → Yedeği dışa aktar</b> ile yedeğini al (panoya kopyalanır, güvenli bir yere yapıştır), yeni telefonda <b>Yedeği içe aktar</b> ile aktar. Fotoğraflar yedeğe dahil değildir.</p>
-<h2>Pro'yu satın aldım ama açılmadı</h2><p>Aynı Google/Apple hesabıyla giriş yaptığından emin ol, sonra <b>Ayarlar → YKS Pro → Satın alımlarımı geri yükle</b>'ye dokun.</p>
-<h2>Bildirimler gelmiyor</h2><p>Telefon ayarlarından uygulamanın bildirim iznini aç. Bazı telefonlarda (Xiaomi, Huawei vb.) pil tasarrufu ayarından uygulamayı "kısıtlama yok" yapman gerekir.</p>
-<h2>Odak Kilidi çalışmıyor</h2><p>Odak Kilidi yalnız Android'de var ve "Kullanım erişimi" ile "Diğer uygulamaların üzerinde göster" izinlerini ister. Telefon, mesajlar ve ayarlar hiçbir zaman kilitlenmez.</p>
-<h2>Sıralama netleri resmî mi?</h2><p>Hayır. Sıralama, öğrencilerin kendi girdiği netlerle oluşan bir motivasyon tablosudur; ÖSYM sonucu veya derece tahmini değildir.</p>
-</main></body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YKS Yolculuğum: Kişisel YKS planı, Pomodoro ve PÜF Akademi kitapları</title>
+<meta name="description" content="Alanına ve seviyene göre her gün ne çalışacağını söyleyen YKS uygulaması. Kişisel plan, Pomodoro, deneme neti takibi; 25 konu ve soru kitabı, 25 deneme ve Master Plan çalışma programları uygulamanın içinde.">
+<meta name="theme-color" content="#0e0a2e">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="YKS Yolculuğum">
+<meta property="og:description" content="Sınava kadar her gün ne çalışacağını bil. Kişisel plan, Pomodoro, net takibi ve uygulamanın içinde PÜF Akademi kitapları.">
+<meta property="og:image" content="https://harungcr73.github.io/yks-yolculugum/assets/og.jpg">
+<meta property="og:url" content="https://harungcr73.github.io/yks-yolculugum/">
+<link rel="canonical" href="https://harungcr73.github.io/yks-yolculugum/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837981255">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"YKS Yolculuğum","operatingSystem":"Android, iOS","applicationCategory":"EducationalApplication","inLanguage":"tr","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"installUrl":"https://apps.apple.com/tr/app/yks-yolculu%C4%9Fum/id6837981255","description":"Alanına ve seviyene göre kişisel YKS çalışma planı, Pomodoro, deneme neti takibi ve PÜF Akademi konu ve soru kitapları, denemeler ve Master Plan çalışma programları."}
+</script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<!-- Sabit arka plan: kaydırdıkça ilerleyen hikâye -->
+<div class="sahne" aria-hidden="true">
+<!--SAHNE-BASLA-->
+<svg class="sahne-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-duvar-gece" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1546"/><stop offset="1" stop-color="#0d0a26"/></linearGradient>
+    <linearGradient id="g-duvar-sabah" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3a72"/><stop offset=".6" stop-color="#6b4d78"/><stop offset="1" stop-color="#3a2b58"/></linearGradient>
+    <linearGradient id="g-gok-gece" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b2e"/><stop offset="1" stop-color="#2a1a64"/></linearGradient>
+    <linearGradient id="g-gok-sabah" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f83d8"/><stop offset=".55" stop-color="#f3a27e"/><stop offset="1" stop-color="#ffd99b"/></linearGradient>
+    <radialGradient id="g-lamba" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98f" stop-opacity=".75"/><stop offset=".45" stop-color="#ffb85c" stop-opacity=".22"/><stop offset="1" stop-color="#ff9d3d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g-koni" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a6" stop-opacity=".55"/><stop offset="1" stop-color="#ffcf7a" stop-opacity=".05"/></linearGradient>
+    <linearGradient id="g-huzme" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0cf" stop-opacity=".38"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></linearGradient>
+    <linearGradient id="g-masa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3326"/><stop offset="1" stop-color="#2c1d15"/></linearGradient>
+    <radialGradient id="g-nane" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4de9e2" stop-opacity=".45"/><stop offset="1" stop-color="#4de9e2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g-ay" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d8" stop-opacity=".6"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g-gok-sinav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb4f2"/><stop offset=".7" stop-color="#cfe3f7"/><stop offset="1" stop-color="#ffe9c9"/></linearGradient>
+    <radialGradient id="g-gunes" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffbe6"/><stop offset=".3" stop-color="#fff1bd" stop-opacity=".9"/><stop offset="1" stop-color="#ffe7a1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g-bina" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#efe6d6"/><stop offset="1" stop-color="#cbbfae"/></linearGradient>
+    <linearGradient id="g-zemin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9bba5"/><stop offset="1" stop-color="#9c8c78"/></linearGradient>
+    <radialGradient id="g-patlama" cx=".5" cy=".55" r=".75"><stop offset="0" stop-color="#ffd36b"/><stop offset=".25" stop-color="#e26bd8"/><stop offset=".6" stop-color="#5a24b0"/><stop offset="1" stop-color="#140c3c"/></radialGradient>
+    <linearGradient id="g-gok-kampus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26185e"/><stop offset=".45" stop-color="#9b4a9c"/><stop offset=".75" stop-color="#ff8a5c"/><stop offset="1" stop-color="#ffd28a"/></linearGradient>
+    <linearGradient id="g-yol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0a070"/><stop offset="1" stop-color="#3b2340"/></linearGradient>
+    <filter id="f-kenar-lamba" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="-3" dy="-1" stdDeviation="1.4" flood-color="#ffc66b" flood-opacity=".95"/></filter>
+    <filter id="f-kenar-gunes" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="3" dy="-1" stdDeviation="1.6" flood-color="#fff0c0" flood-opacity=".9"/></filter>
+    <filter id="f-kenar-sicak" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="-2" stdDeviation="2.5" flood-color="#ffcf7a" flood-opacity=".9"/></filter>
+    <filter id="f-bulanik"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="c-pencere"><rect x="1080" y="130" width="360" height="390"/></clipPath>
+    <clipPath id="c-poster"><rect x="246" y="156" width="198" height="138"/></clipPath>
+  </defs>
+
+  <!-- ============ 1. ODA: gece çalışma, sabaha dönüş ============ -->
+  <g id="sahne-oda">
+    <rect width="1600" height="900" fill="url(#g-duvar-gece)"/>
+    <rect id="oda-duvar-sabah" width="1600" height="900" fill="url(#g-duvar-sabah)" opacity="0"/>
+    <rect y="760" width="1600" height="140" fill="#0a0718"/>
+
+    <!-- pencere -->
+    <rect x="1060" y="110" width="400" height="430" rx="6" fill="#241c4c"/>
+    <g clip-path="url(#c-pencere)">
+      <rect x="1080" y="130" width="360" height="390" fill="url(#g-gok-gece)"/>
+      <g id="oda-yildiz" fill="#fff">
+        <circle cx="1110" cy="160" r="1.6"/><circle cx="1170" cy="210" r="1.2"/><circle cx="1230" cy="150" r="1.8"/><circle cx="1300" cy="240" r="1.1"/><circle cx="1400" cy="170" r="1.5"/><circle cx="1140" cy="280" r="1"/><circle cx="1290" cy="190" r="1.3"/><circle cx="1420" cy="290" r="1.1"/>
+        <circle cx="1365" cy="205" r="44" fill="url(#g-ay)"/><circle cx="1365" cy="205" r="20" fill="#fff6d8"/>
+      </g>
+      <g id="oda-gok-sabah" opacity="0">
+        <rect x="1080" y="130" width="360" height="390" fill="url(#g-gok-sabah)"/>
+        <circle cx="1190" cy="470" r="110" fill="url(#g-gunes)"/>
+      </g>
+      <path id="oda-sehir" fill="#0e0a2a" d="M1080 520V420h30v-30h40v50h25v-80h45v60h30v-40h35v70h40v-100h50v70h30v-30h35v150Z"/>
+      <g id="oda-sehir-isik" fill="#ffd27a">
+        <rect x="1160" y="380" width="5" height="6"/><rect x="1170" y="400" width="5" height="6"/><rect x="1225" y="410" width="5" height="6"/><rect x="1290" y="360" width="5" height="6"/><rect x="1300" y="385" width="5" height="6"/><rect x="1310" y="430" width="5" height="6"/><rect x="1395" y="420" width="5" height="6"/><rect x="1120" y="440" width="5" height="6"/><rect x="1250" y="450" width="5" height="6"/>
+      </g>
+    </g>
+    <rect x="1255" y="130" width="10" height="390" fill="#241c4c"/>
+    <rect x="1080" y="320" width="360" height="10" fill="#241c4c"/>
+    <rect x="1040" y="536" width="440" height="16" rx="3" fill="#2e245c"/>
+    <path d="M1010 88h70c-10 120 10 300-6 480h-74c22-150 0-330 10-480Z" fill="#3a1f6c"/>
+    <path d="M1478 88h60c6 170-14 330 4 480h-70c-12-150 12-320 6-480Z" fill="#3a1f6c"/>
+
+    <!-- sabah ışık hüzmesi -->
+    <polygon id="oda-huzme" points="1080,150 1440,150 1180,880 520,880" fill="url(#g-huzme)" opacity="0"/>
+
+    <!-- hedef üniversite posteri -->
+    <g transform="rotate(-2 345 225)">
+      <rect x="238" y="148" width="214" height="154" fill="#efe9ff"/>
+      <g clip-path="url(#c-poster)">
+        <rect x="246" y="156" width="198" height="138" fill="#f5a56f"/>
+        <rect x="246" y="156" width="198" height="70" fill="#7f8fe0"/>
+        <path d="M262 294v-70h40v-20l43-28 43 28v20h40v70Z" fill="#3a2a5c"/>
+        <g fill="#f5d9a8"><rect x="300" y="236" width="8" height="40"/><rect x="318" y="236" width="8" height="40"/><rect x="336" y="236" width="8" height="40"/><rect x="354" y="236" width="8" height="40"/><rect x="372" y="236" width="8" height="40"/></g>
+        <rect x="340" y="150" width="10" height="30" fill="#3a2a5c"/>
+      </g>
+      <rect x="316" y="138" width="60" height="18" fill="#ffd86b" opacity=".85" transform="rotate(4 346 147)"/>
+      <text x="345" y="326" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="17" fill="#cfc4f5">hedefim</text>
+    </g>
+
+    <!-- takvim: günler çarpılır -->
+    <g transform="rotate(1.5 565 235)">
+      <rect x="480" y="140" width="170" height="196" rx="4" fill="#efe9ff"/>
+      <rect x="480" y="140" width="170" height="34" rx="4" fill="#e04e6a"/>
+      <text x="565" y="163" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="700" font-size="13" fill="#fff">YKS 2027</text>
+      <g id="oda-takvim" stroke="#e04e6a" stroke-width="2.4" stroke-linecap="round"></g>
+      <circle cx="626" cy="314" r="11" fill="none" stroke="#e04e6a" stroke-width="2.5"/>
+      <text x="626" y="319" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="700" font-size="12" fill="#e04e6a">19</text>
+    </g>
+
+    <!-- net grafiği yapışkan not -->
+    <g transform="rotate(-5 750 250)">
+      <rect x="690" y="186" width="124" height="124" fill="#ffd86b"/>
+      <text x="704" y="208" font-family="Figtree, sans-serif" font-weight="700" font-size="13" fill="#6a4a00">netlerim</text>
+      <g id="oda-grafik" fill="#7a4dd8">
+        <rect x="706" y="292" width="16" height="14"/><rect x="728" y="292" width="16" height="20"/><rect x="750" y="292" width="16" height="26"/><rect x="772" y="292" width="16" height="32"/><rect x="794" y="292" width="12" height="38"/>
+      </g>
+    </g>
+
+    <!-- saat -->
+    <circle cx="905" cy="190" r="42" fill="#efe9ff" stroke="#2a2150" stroke-width="6"/>
+    <g stroke="#2a2150" stroke-linecap="round">
+      <line id="oda-akrep" x1="905" y1="190" x2="905" y2="166" stroke-width="5"/>
+      <line id="oda-yelkovan" x1="905" y1="190" x2="905" y2="158" stroke-width="3"/>
+    </g>
+    <circle cx="905" cy="190" r="4" fill="#2a2150"/>
+
+    <!-- masa -->
+    <polygon points="120,640 1480,640 1530,682 70,682" fill="url(#g-masa)"/>
+    <rect x="70" y="682" width="1460" height="40" fill="#1e140e"/>
+    <rect x="110" y="722" width="32" height="180" fill="#140d09"/>
+    <rect x="1458" y="722" width="32" height="180" fill="#140d09"/>
+
+    <!-- lamba ve ışığı -->
+    <g id="oda-lamba-isik">
+      <circle cx="400" cy="470" r="230" fill="url(#g-lamba)"/>
+      <polygon points="372,462 452,478 700,650 120,650" fill="url(#g-koni)"/>
+      <ellipse cx="420" cy="646" rx="320" ry="26" fill="#ffd27a" opacity=".22"/>
+    </g>
+    <ellipse cx="300" cy="640" rx="54" ry="10" fill="#2b2a3f"/>
+    <path d="M300 638 262 524 362 440" fill="none" stroke="#3b3a55" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="336,412 432,444 410,482 318,452" fill="#4a4870"/>
+    <ellipse id="oda-ampul" cx="390" cy="466" rx="30" ry="9" fill="#fff1c9" transform="rotate(18 390 466)"/>
+
+    <!-- kahve (sabah) -->
+    <g id="oda-kahve" opacity="0">
+      <path d="M548 598h52v34a10 10 0 0 1-10 10h-32a10 10 0 0 1-10-10Z" fill="#e9e2ff"/>
+      <path d="M600 606q16 0 16 12t-16 12" fill="none" stroke="#e9e2ff" stroke-width="5"/>
+      <path class="buhar" d="M562 590q-8-14 0-26t0-26" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+      <path class="buhar buhar-2" d="M584 590q-8-14 0-26t0-26" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- kitap yığını: ilerledikçe büyür -->
+    <g id="oda-kitaplar">
+      <rect x="1170" y="614" width="230" height="26" rx="3" fill="#2a5bd7"/>
+      <rect x="1180" y="588" width="214" height="26" rx="3" fill="#c0392b"/>
+      <rect x="1162" y="562" width="226" height="26" rx="3" fill="#1f8a5b"/>
+      <rect x="1176" y="536" width="210" height="26" rx="3" fill="#6b3fa0"/>
+      <rect x="1168" y="510" width="222" height="26" rx="3" fill="#d9822b"/>
+      <rect x="1184" y="484" width="204" height="26" rx="3" fill="#2a5bd7"/>
+      <rect x="1172" y="458" width="218" height="26" rx="3" fill="#8e2f6e"/>
+      <rect x="1180" y="432" width="206" height="26" rx="3" fill="#1f8a5b"/>
+      <rect x="1166" y="406" width="220" height="26" rx="3" fill="#c0392b"/>
+      <rect x="1178" y="380" width="210" height="26" rx="3" fill="#2a5bd7"/>
+      <rect x="1170" y="354" width="216" height="26" rx="3" fill="#d9822b"/>
+      <rect x="1182" y="328" width="202" height="26" rx="3" fill="#6b3fa0"/>
+    </g>
+
+    <!-- telefon: Pomodoro -->
+    <circle cx="1060" cy="586" r="90" fill="url(#g-nane)"/>
+    <rect x="1032" y="536" width="56" height="102" rx="9" fill="#0c0a1f" stroke="#3a3260" stroke-width="2"/>
+    <rect x="1037" y="544" width="46" height="86" rx="5" fill="#1b1548"/>
+    <circle cx="1060" cy="580" r="15" fill="none" stroke="#2e2668" stroke-width="4"/>
+    <circle id="oda-pomodoro" cx="1060" cy="580" r="15" fill="none" stroke="#4de9e2" stroke-width="4" stroke-dasharray="94.2" stroke-dashoffset="30" transform="rotate(-90 1060 580)" stroke-linecap="round"/>
+    <rect x="1046" y="606" width="28" height="6" rx="3" fill="#a14cff"/>
+
+    <!-- açık kitap -->
+    <polygon points="640,618 760,612 768,640 628,642" fill="#f4f0ff"/>
+    <polygon points="768,612 892,618 904,642 768,640" fill="#e6e0f7"/>
+    <g stroke="#b9b0d8" stroke-width="1.5"><line x1="652" y1="624" x2="750" y2="620"/><line x1="650" y1="630" x2="752" y2="627"/><line x1="784" y1="620" x2="880" y2="624"/><line x1="786" y1="627" x2="884" y2="631"/></g>
+
+    <!-- öğrenci: arkadan, lamba ışığıyla kenar parlaması -->
+    <g id="oda-ogrenci" filter="url(#f-kenar-lamba)" fill="#0d0a22">
+      <path d="M776 472q4-28 36-32h64q30 4 36 32l14 220H762Z"/>
+      <path d="M806 448q34 26 72 0q-6-20-36-20q-30 0-36 20Z" fill="#17123a"/>
+      <rect x="830" y="420" width="24" height="26"/>
+      <circle cx="842" cy="392" r="35"/>
+      <path d="M808 384q2-40 38-42q36 2 34 40q-14-16-34-18q-22 2-38 20Z" fill="#07051a"/>
+      <path d="M904 476q44 40 46 86q-2 30-46 52" fill="none" stroke="#0d0a22" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M782 476q-30 44-24 86q6 30 46 50" fill="none" stroke="#0d0a22" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <line x1="902" y1="616" x2="926" y2="596" stroke="#ffd86b" stroke-width="4" stroke-linecap="round"/>
+    <!-- sandalye sırtı -->
+    <rect x="772" y="612" width="148" height="104" rx="18" fill="#1a1338" stroke="#2c2260" stroke-width="3"/>
+    <rect x="836" y="716" width="20" height="120" fill="#140f2e"/>
+    <ellipse cx="846" cy="880" rx="140" ry="12" fill="#000" opacity=".4"/>
+  </g>
+
+  <!-- ============ 2. SINAV GÜNÜ ============ -->
+  <g id="sahne-sinav" opacity="0">
+    <rect width="1600" height="900" fill="url(#g-gok-sinav)"/>
+    <circle cx="1320" cy="170" r="160" fill="url(#g-gunes)"/>
+    <g fill="#fff" opacity=".75"><ellipse cx="300" cy="170" rx="90" ry="22"/><ellipse cx="360" cy="155" rx="60" ry="24"/><ellipse cx="900" cy="120" rx="110" ry="20"/><ellipse cx="960" cy="108" rx="60" ry="20"/></g>
+    <g fill="#6f9a73"><circle cx="80" cy="560" r="70"/><circle cx="190" cy="540" r="85"/><circle cx="300" cy="565" r="62"/><circle cx="1520" cy="550" r="80"/><circle cx="1590" cy="570" r="70"/></g>
+    <g fill="#5b8763"><circle cx="130" cy="590" r="60"/><circle cx="250" cy="595" r="55"/><circle cx="1480" cy="595" r="60"/></g>
+    <!-- bina -->
+    <rect x="760" y="300" width="700" height="345" fill="url(#g-bina)"/>
+    <rect x="740" y="286" width="740" height="22" fill="#d8ccb8"/>
+    <g fill="#8eabcf">
+      <rect x="800" y="340" width="70" height="80"/><rect x="900" y="340" width="70" height="80"/><rect x="1250" y="340" width="70" height="80"/><rect x="1350" y="340" width="70" height="80"/>
+      <rect x="800" y="450" width="70" height="80"/><rect x="900" y="450" width="70" height="80"/><rect x="1250" y="450" width="70" height="80"/><rect x="1350" y="450" width="70" height="80"/>
+    </g>
+    <rect x="1010" y="330" width="200" height="56" rx="4" fill="#2b2160"/>
+    <text x="1110" y="366" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="24" fill="#ffd86b">SINAV BİNASI</text>
+    <rect x="1040" y="430" width="140" height="215" fill="#3a2f48"/>
+    <rect x="1048" y="438" width="58" height="207" fill="#4d4060"/><rect x="1114" y="438" width="58" height="207" fill="#4d4060"/>
+    <rect x="1000" y="400" width="12" height="245" fill="#e6dccb"/><rect x="1208" y="400" width="12" height="245" fill="#e6dccb"/>
+    <!-- afiş -->
+    <g transform="rotate(-1 560 520)">
+      <rect x="430" y="470" width="270" height="86" fill="#a14cff"/>
+      <text x="565" y="508" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="30" fill="#fff">YKS 2027</text>
+      <text x="565" y="538" text-anchor="middle" font-family="Figtree, sans-serif" font-weight="600" font-size="17" fill="#ffe9a8">19-20 Haziran</text>
+      <rect x="450" y="556" width="8" height="90" fill="#6a5a7a"/><rect x="672" y="556" width="8" height="90" fill="#6a5a7a"/>
+    </g>
+    <!-- zemin -->
+    <rect y="640" width="1600" height="260" fill="url(#g-zemin)"/>
+    <path d="M1040 640 1180 640 1500 900 520 900Z" fill="#d9ccb8" opacity=".7"/>
+    <!-- diğer adaylar -->
+    <g fill="#3e3656" opacity=".85">
+      <g transform="translate(1010 560) scale(.55)"><circle cx="0" cy="-10" r="18"/><path d="M-22 10h44l6 90h-56Z"/><path d="M-12 100v60M12 100v60" stroke="#3e3656" stroke-width="16" stroke-linecap="round"/></g>
+      <g transform="translate(1220 570) scale(.6)"><circle cx="0" cy="-10" r="18"/><path d="M-22 10h44l6 90h-56Z"/><path d="M-12 100v60M12 100v60" stroke="#3e3656" stroke-width="16" stroke-linecap="round"/></g>
+      <g transform="translate(1290 585) scale(.66)"><circle cx="0" cy="-10" r="18"/><path d="M-22 10h44l6 90h-56Z"/><path d="M-12 100v60M12 100v60" stroke="#3e3656" stroke-width="16" stroke-linecap="round"/></g>
+    </g>
+    <!-- bizim öğrenci: yürüyor -->
+    <g id="sinav-ogrenci" transform="translate(360 0)">
+      <ellipse cx="0" cy="868" rx="90" ry="14" fill="#5a4a3a" opacity=".35"/>
+      <g filter="url(#f-kenar-gunes)" fill="#1c1834">
+        <path d="M-40 640q-6-20 14-26h52q18 4 16 26l8 150h-96Z"/>
+        <rect x="-60" y="628" width="40" height="110" rx="14" fill="#2f2560"/>
+        <circle cx="0" cy="582" r="40"/>
+        <path d="M-38 574q2-46 42-48q42 4 38 46q-18-20-40-20q-22 0-40 22Z" fill="#0c0a1e"/>
+        <path d="M-10 784 -40 866M12 784 46 862" fill="none" stroke="#1c1834" stroke-width="34" stroke-linecap="round"/>
+        <path d="M30 650q30 50 20 110" fill="none" stroke="#1c1834" stroke-width="26" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ============ 3. SONUÇ ============ -->
+  <g id="sahne-sonuc" opacity="0">
+    <rect width="1600" height="900" fill="url(#g-patlama)"/>
+    <g id="sonuc-isinlar" opacity=".18" fill="#fff">
+      <polygon points="800,500 760,-200 840,-200"/><polygon points="800,500 1300,-150 1360,-90"/><polygon points="800,500 1800,300 1800,380"/><polygon points="800,500 1500,1100 1430,1140"/><polygon points="800,500 300,-150 240,-90"/><polygon points="800,500 -200,300 -200,380"/><polygon points="800,500 100,1100 170,1140"/><polygon points="800,500 760,1200 840,1200"/>
+    </g>
+    <path fill="#140f30" d="M0 900V720h60v-50h50v80h40v-120h70v60h50v-40h60v100h50v-160h80v120h40v-60h60v40h70v-90h60v110h50v-70h80v50h40v-140h70v120h50v-60h60v80h50v-100h70v60h50v-40h60v90h70v-60h60v80h50v-50h80V900Z"/>
+    <g id="sonuc-konfeti"></g>
+    <g transform="translate(800 0)">
+      <ellipse cx="0" cy="850" rx="110" ry="16" fill="#000" opacity=".35"/>
+      <g filter="url(#f-kenar-sicak)" fill="#120c2c">
+        <path d="M-46 470q-6-24 16-30h60q22 6 16 30l10 170h-112Z"/>
+        <circle cx="0" cy="404" r="44"/>
+        <path d="M-42 396q2-50 46-52q46 4 42 50q-20-22-44-22q-24 0-44 24Z" fill="#080616"/>
+        <path d="M-40 470q-40-60-60-150" fill="none" stroke="#120c2c" stroke-width="30" stroke-linecap="round"/>
+        <path d="M40 470q40-60 66-160" fill="none" stroke="#120c2c" stroke-width="30" stroke-linecap="round"/>
+        <path d="M-18 630q-30 70-70 90M18 630q40 60 30 120" fill="none" stroke="#120c2c" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(106 300) rotate(14)">
+        <circle cx="0" cy="-10" r="70" fill="url(#g-nane)"/>
+        <rect x="-26" y="-50" width="52" height="96" rx="9" fill="#0c0a1f" stroke="#4de9e2" stroke-width="2"/>
+        <rect x="-21" y="-43" width="42" height="80" rx="5" fill="#1b1548"/>
+        <circle cx="0" cy="-12" r="12" fill="#4de9e2"/>
+        <path d="M-6 -12l4 5 8-10" fill="none" stroke="#0c0a1f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="-14" y="8" width="28" height="5" rx="2" fill="#ffd86b"/><rect x="-10" y="18" width="20" height="4" rx="2" fill="#8f86c0"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ============ 4. KAMPÜS ============ -->
+  <g id="sahne-kampus" opacity="0">
+    <rect width="1600" height="900" fill="url(#g-gok-kampus)"/>
+    <circle cx="800" cy="600" r="240" fill="url(#g-gunes)"/>
+    <circle cx="800" cy="600" r="70" fill="#fff1c4"/>
+    <g fill="#2a1a4a">
+      <path d="M640 640V470h40v-60h20v-50h20v-40l20-30 20 30v40h20v50h20v60h40v170Z"/>
+      <path d="M380 640V520h120v-30h80v150Z"/><path d="M960 640V500h110v-40h90v180Z"/>
+    </g>
+    <g fill="#1d1236">
+      <circle cx="120" cy="560" r="110"/><circle cx="260" cy="600" r="90"/><circle cx="20" cy="620" r="80"/>
+      <circle cx="1480" cy="560" r="110"/><circle cx="1340" cy="600" r="90"/><circle cx="1590" cy="620" r="80"/>
+    </g>
+    <path d="M760 640h80l420 260H340Z" fill="url(#g-yol)"/>
+    <rect y="636" width="1600" height="8" fill="#3a2350" opacity=".5"/>
+    <rect y="640" width="760" height="260" fill="#24163a"/><rect x="840" y="640" width="760" height="260" fill="#24163a"/>
+    <path d="M760 640 340 900H0V640Z" fill="#2a1a42"/><path d="M840 640 1260 900h340V640Z" fill="#2a1a42"/>
+    <!-- kapı -->
+    <g fill="#160d2a">
+      <rect x="470" y="360" width="70" height="320"/><rect x="1060" y="360" width="70" height="320"/>
+      <path d="M470 380q330-170 660 0v40q-330-150-660 0Z"/>
+      <rect x="455" y="340" width="100" height="26"/><rect x="1045" y="340" width="100" height="26"/>
+    </g>
+    <text x="800" y="318" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="30" letter-spacing="6" fill="#ffd28a" opacity=".9">ÜNİVERSİTE</text>
+    <g fill="none" stroke="#1d1236" stroke-width="3" stroke-linecap="round"><path d="M520 200q12-10 24 0q12-10 24 0"/><path d="M600 160q9-8 18 0q9-8 18 0"/><path d="M1020 230q10-9 20 0q10-9 20 0"/></g>
+    <!-- öğrenci: kampüse bakıyor -->
+    <g transform="translate(800 0)">
+      <path d="M-40 880 -260 900h560Z" fill="#120a22" opacity=".55"/>
+      <g filter="url(#f-kenar-sicak)" fill="#120a24">
+        <rect x="-52" y="610" width="104" height="120" rx="22" fill="#2f2160"/>
+        <path d="M-50 640q-6-28 18-34h64q24 6 18 34l10 170h-120Z"/>
+        <circle cx="0" cy="566" r="44"/>
+        <path d="M-42 560q2-50 46-52q46 4 42 50q-20-22-44-22q-24 0-44 24Z" fill="#080512"/>
+        <path d="M-18 800v90M18 800v90" fill="none" stroke="#120a24" stroke-width="36" stroke-linecap="round"/>
+        <path d="M-50 640q-20 60-10 140M50 640q20 60 10 140" fill="none" stroke="#120a24" stroke-width="26" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
+<!--SAHNE-BITIR-->
+  <div class="sahne-perde"></div>
+  <div class="sahne-gren"></div>
+</div>
+
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="marka" href="#" aria-label="YKS Yolculuğum ana sayfa">
+      <img src="assets/ikon.png" alt="" width="36" height="36">
+      <span>YKS Yolculuğum</span>
+    </a>
+    <nav class="menu" aria-label="Ana menü">
+      <a href="#kitaplar">Kitaplar</a>
+      <a href="#ici">İçine bak</a>
+      <a href="#nasil">Nasıl çalışır</a>
+      <a href="#ekranlar">Ekranlar</a>
+      <a href="#pro">Ücretsiz ve Pro</a>
+      <a href="#sss">Sorular</a>
+    </nav>
+    <a class="dugme dugme-kucuk" href="#indir">İndir</a>
+  </div>
+  <div class="ilerleme" aria-hidden="true"><span></span></div>
+</header>
+
+<main id="icerik">
+
+<!-- HERO -->
+<section class="hero" data-sahne="0">
+  <div class="kap hero-ic">
+    <a class="yeni-rozet" href="#kitaplar"><span class="nokta"></span>Yeni sürüm 1.0.4: 25 kitap, 25 deneme ve Master Plan uygulamada</a>
+    <h1 class="hero-baslik">
+      <span class="satir"><span>Sınava kadar</span></span>
+      <span class="satir"><span>her gün ne</span></span>
+      <span class="satir"><span>çalışacağını bil.</span></span>
+    </h1>
+    <p class="giris">Takma adını, hedef üniversiteni ve alanını yaz. YKS Yolculuğum bugünün programını çıkarır, tekrarlarını hatırlatır, denemelerine göre zayıf dersini öne alır.</p>
+    <div class="magaza-dugmeleri" data-magaza></div>
+    <div class="hero-alt">
+      <p class="geri-sayim-cip"><strong data-geri-sayim="tyt">—</strong> gün kaldı, TYT 19 Haziran 2027</p>
+      <p class="kucuk-not">Ücretsiz. Üye olmak, e-posta ya da şifre yok.</p>
+    </div>
+  </div>
+  <a class="kaydir-ipucu" href="#hikaye-1"><span class="fare"><span></span></span>Kaydır, yolculuğu izle</a>
+</section>
+
+<!-- HİKÂYE 1 -->
+<section class="hikaye" id="hikaye-1" data-sahne="0.35">
+  <div class="kap hikaye-ic">
+    <p class="hikaye-zaman">Kasım, gece 23.40</p>
+    <p class="hikaye-metin">Ev uyuyor. O, günün üçüncü Pomodoro'sunda.</p>
+    <p class="hikaye-alt">Plan o gün için altı görev çıkardı. Dördü yeşil, ikisi kaldı.</p>
+  </div>
+</section>
+
+<!-- RAKAMLAR -->
+<section class="rakamlar panel-bolum" data-sahne="0.7">
+  <div class="kap">
+    <dl class="rakam-izgara">
+      <div><dt>konu ve soru kitabı</dt><dd data-say="25">25</dd></div>
+      <div><dt>deneme, çözümleriyle</dt><dd data-say="25">25</dd></div>
+      <div><dt>özgün soru</dt><dd data-say="6269">6.269</dd></div>
+      <div><dt>rozet</dt><dd data-say="82">82</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- KİTAPLAR -->
+<section class="kitaplar panel-bolum" id="kitaplar" data-sahne="0.95">
+  <div class="kap">
+    <div class="bolum-bas">
+      <p class="surum-notu">1.0.4 ile gelen en büyük yenilik</p>
+      <h2>Bütün kütüphane cebinde.</h2>
+      <p class="bolum-giris">PÜF Akademi'nin konu ve soru kitapları, 5'er deneme ve her alan için Master Plan çalışma programı uygulamanın yeni <strong>Kitaplarım</strong> sekmesinde. Bugün planında hangi ders varsa, o dersin kitabı ana sayfanda seni bekler.</p>
+    </div>
+
+    <div class="alan-sec" role="tablist" aria-label="Alanını seç">
+      <button role="tab" data-alan="tyt" aria-selected="true">TYT</button>
+      <button role="tab" data-alan="say" aria-selected="false">AYT Sayısal</button>
+      <button role="tab" data-alan="ea" aria-selected="false">AYT Eşit Ağırlık</button>
+      <button role="tab" data-alan="soz" aria-selected="false">AYT Sözel</button>
+      <button role="tab" data-alan="dil" aria-selected="false">YDT</button>
+    </div>
+
+    <p class="raf-ozet" data-raf-ozet></p>
+    <p class="raf-ipucu">Bir kitabın kapağına dokun: kapağı ve en iyi 6 sayfası açılsın, sayfalarını çevir.</p>
+    <div class="raflar" data-raf role="tabpanel" aria-live="polite"></div>
+
+    <div class="paket-alani">
+      <div class="paket-metin">
+        <h3>Alanına göre paket</h3>
+        <p>Paketler alanının bütün kitaplarını, denemelerini ve Master Plan'ını birlikte açar. Tek seferlik alımdır, abonelik yoktur. Satın aldığın kitaplar internetsiz okunur.</p>
+        <p>Tek tek de alabilirsin: büyük soru bankaları <strong>79 TL</strong>, tek ders kitapları <strong>49 TL</strong>, 5 denemelik setler <strong>79 TL</strong>.</p>
+        <p class="fiyat-not">Fiyatlar uygulamadaki mağaza fiyatıdır; App Store ve Google Play'de bölgeye göre değişebilir.</p>
+      </div>
+      <div class="paketler" data-paketler></div>
+    </div>
+  </div>
+</section>
+
+<!-- KİTABIN İÇİ -->
+<section class="ici panel-bolum" id="ici" data-sahne="1.35">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2>Kitabın içine bak</h2>
+      <p class="bolum-giris">Her kitabın kapağı ve en iyi 6 sayfası burada. Sayfaya dokun ya da kaydır, kitap gibi çevrilsin. Raftaki herhangi bir kitaba dokunursan onun sayfaları açılır.</p>
+    </div>
+    <div class="ici-sekmeler" role="tablist" aria-label="Önizlenecek kitap">
+      <button role="tab" data-kitap="tyt_matematik" aria-selected="true">TYT Matematik</button>
+      <button role="tab" data-kitap="tyt_master_plan" aria-selected="false">TYT Master Plan</button>
+      <button role="tab" data-kitap="tyt_deneme_1" aria-selected="false">TYT Genel Deneme 1</button>
+      <button role="tab" data-kitap="ayt_edebiyat" aria-selected="false">AYT Edebiyat</button>
+      <button role="tab" data-kitap="ayt_fizik" aria-selected="false">AYT Fizik</button>
+      <button role="tab" data-kitap="ydt_grammar" aria-selected="false">YDT Grammar</button>
+    </div>
+    <div data-ici-kitap></div>
+    <ul class="okuyucu-ozellik">
+      <li><strong>İlk konu ücretsiz.</strong> Her kitabın girişi, ilk konusu, testi ve çözümleri satın almadan açık.</li>
+      <li><strong>Kaldığın sayfa hatırlanır.</strong> Yer imi ekler, istediğin sayfaya atlarsın.</li>
+      <li><strong>Çözümler tek dokunuşta.</strong> Testi bitirince doğrudan çözüm sayfasına geçersin.</li>
+      <li><strong>Deneme netin Analiz'e yazılır.</strong> Gelişim grafiğin ve zayıf ders önceliğin güncellenir.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HİKÂYE 2 -->
+<section class="hikaye" id="hikaye-2" data-sahne="2">
+  <div class="kap hikaye-ic">
+    <p class="hikaye-zaman">Mart, sabah 06.30</p>
+    <p class="hikaye-metin">Takvimde çarpılar çoğaldı. Netler her denemede biraz daha yukarıda.</p>
+    <p class="hikaye-alt">Zayıf ders planda öne alındı. Unutulan konular 1, 7 ve 30 gün sonra tekrar olarak geri geldi.</p>
+  </div>
+</section>
+
+<!-- NASIL ÇALIŞIR -->
+<section class="nasil panel-bolum" id="nasil" data-sahne="2.15">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2>İlk açılıştan sınav sabahına</h2>
+      <p class="bolum-giris">Kurulum bir dakika sürer. Sonrasında her sabah uygulamayı açman yeterli.</p>
+    </div>
+    <ol class="adimlar">
+      <li>
+        <h3>Hedefini yaz</h3>
+        <p>Takma ad, hedef üniversite ve bölüm, alan (SAY, EA, SÖZ, DİL ya da Sadece TYT) ve seviyeni seç. İstersen hedef kampüsünün fotoğrafını ekle; her açışta arka planda seni karşılar.</p>
+      </li>
+      <li>
+        <h3>Planın hazır</h3>
+        <p>Sınava kalan güne göre günlük, haftalık ve aylık program çıkar. TYT ve AYT'yi birlikte ya da önce TYT çalışabilirsin. Kendi görevini ekler, sürükleyip sıralarsın.</p>
+      </li>
+      <li>
+        <h3>Odaklan ve işaretle</h3>
+        <p>Pomodoro ile ders seçip çalış; süren derse yazılır. Biten görev yeşile döner. Konular 1, 7 ve 30 gün sonra tekrar olarak otomatik geri gelir.</p>
+      </li>
+      <li>
+        <h3>Denemeni gir, plan düzelsin</h3>
+        <p>TYT, AYT ve YDT netlerini ders ders gir. Zayıf kaldığın ders sonraki günlerde planda öne çıkar, gelişimini grafikte görürsün.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- EKRANLAR -->
+<section class="ekranlar panel-bolum" id="ekranlar" data-sahne="2.4">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2>Uygulamanın içinden</h2>
+      <p class="bolum-giris">Kaydırarak bak. Ekranlar uygulamadan, örnek bir öğrencinin verileriyle.</p>
+    </div>
+  </div>
+  <div class="serit" tabindex="0" aria-label="Uygulama ekran görüntüleri, yatay kaydırılır">
+    <figure><img src="assets/ekran/01_home.webp" alt="Ana sayfa ve sınav geri sayımı" width="540" height="960" loading="lazy"></figure>
+    <figure><img src="assets/ekran/02_tasks.webp" alt="Bugünün görev listesi" width="540" height="960" loading="lazy"></figure>
+    <figure><img src="assets/ekran/03_plan_weekly.webp" alt="Haftalık çalışma planı" width="540" height="960" loading="lazy"></figure>
+    <figure><img src="assets/ekran/04_pomo_idle.webp" alt="Pomodoro sayacı" width="540" height="960" loading="lazy"></figure>
+    <figure><img src="assets/ekran/05_analiz.webp" alt="Deneme neti analizi" width="540" height="960" loading="lazy"></figure>
+    <figure><img src="assets/ekran/06_hedefler.webp" alt="Aylık hedefler" width="540" height="960" loading="lazy"></figure>
+    <figure><img src="assets/ekran/07_rozet.webp" alt="Rozetler" width="540" height="960" loading="lazy"></figure>
+    <figure><img src="assets/ekran/08_rapor.webp" alt="Haftalık rapor" width="540" height="960" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- HİKÂYE 3 -->
+<section class="hikaye" id="hikaye-3" data-sahne="3">
+  <div class="kap hikaye-ic">
+    <p class="hikaye-zaman">19 Haziran 2027, 09.15</p>
+    <p class="hikaye-metin">Aylardır geri saydığı gün geldi.</p>
+    <p class="hikaye-alt">Bu sefer neyi bilip neyi bilmediğini biliyor.</p>
+  </div>
+</section>
+
+<!-- DİĞER ÖZELLİKLER -->
+<section class="dahasi panel-bolum" data-sahne="3.25">
+  <div class="kap">
+    <h2>Bir de bunlar var</h2>
+    <dl class="ozellik-izgara">
+      <div><dt>Soru takibi</dt><dd>Ders ders çözdüğün soruyu yaz, aylık soru hedefine ne kadar yaklaştığını gör.</dd></div>
+      <div><dt>Yanlış defteri</dt><dd>Yanlış sorunun fotoğrafını çek; 1, 7 ve 30 gün sonra tekrar karşına çıksın.</dd></div>
+      <div><dt>Odak kilidi</dt><dd>Android'de çalışırken açmak istemediğin uygulamaları seç; açılınca seni uyarır.</dd></div>
+      <div><dt>Günlüğüm</dt><dd>Günün nasıl geçtiğini birkaç cümleyle yaz, kötü günlerin de kayıtta kalsın.</dd></div>
+      <div><dt>Hatırlatıcı ve günün sözü</dt><dd>Her gün farklı bir hatırlatma ve 100 sözlük motivasyon havuzu.</dd></div>
+      <div><dt>İsteğe bağlı sıralama</dt><dd>Varsayılan kapalı. Açarsan yalnız takma adınla, çalışma süren ve netlerinle katılırsın.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ÜCRETSİZ / PRO -->
+<section class="pro panel-bolum" id="pro" data-sahne="3.5">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2>Ücretsiz başla, istersen Pro'ya geç</h2>
+      <p class="bolum-giris">Plan, Pomodoro ve deneme takibi her zaman ücretsiz. YKS Pro tek seferlik alınır, abonelik değildir.</p>
+    </div>
+    <div class="tablo-kap">
+      <table class="karsilastir">
+        <caption class="gizli">Ücretsiz ve YKS Pro karşılaştırması</caption>
+        <thead><tr><th scope="col">Özellik</th><th scope="col">Ücretsiz</th><th scope="col">YKS Pro</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Kişisel günlük, haftalık ve aylık plan</th><td>Var</td><td>Var</td></tr>
+          <tr><th scope="row">Pomodoro, soru takibi, günlük, hedefler</th><td>Var</td><td>Var</td></tr>
+          <tr><th scope="row">Deneme neti girişi ve zayıf ders önceliği</th><td>Var</td><td>Var</td></tr>
+          <tr><th scope="row">82 rozet, geri sayım, hatırlatıcı</th><td>Var</td><td>Var</td></tr>
+          <tr><th scope="row">Kitapların ücretsiz ilk konuları</th><td>Var</td><td>Var</td></tr>
+          <tr><th scope="row">5 renk teması</th><td>Yok</td><td>Var</td></tr>
+          <tr><th scope="row">Fotoğraflı yanlış defteri</th><td>Yok</td><td>Var</td></tr>
+          <tr><th scope="row">Paylaşılabilir haftalık rapor</th><td>Yok</td><td>Var</td></tr>
+          <tr><th scope="row">Deneme gelişim ve analiz grafikleri</th><td>Yok</td><td>Var</td></tr>
+          <tr><th scope="row">Reklam</th><td>Küçük banner</td><td>Reklamsız</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fiyat-not">PÜF Akademi kitap paketleri Pro'dan ayrı satılır.</p>
+  </div>
+</section>
+
+<!-- HİKÂYE 4 -->
+<section class="hikaye" id="hikaye-4" data-sahne="4">
+  <div class="kap hikaye-ic">
+    <p class="hikaye-zaman">Temmuz</p>
+    <p class="hikaye-metin">Sonuç ekranı açıldı.</p>
+    <p class="hikaye-alt">Kasım gecesi duvara astığı fotoğraf, artık adresi.</p>
+  </div>
+</section>
+
+<!-- GİZLİLİK + SSS -->
+<section class="sss panel-bolum" id="sss" data-sahne="4.3">
+  <div class="kap sss-izgara">
+    <div class="gizlilik-ic">
+      <h2>Verilerin telefonunda kalır</h2>
+      <p>Planın, netlerin, günlüğün ve fotoğrafların cihazında saklanır, bize gönderilmez. Gerçek adını, e-postanı ya da telefon numaranı sormayız. Sıralamaya katılmak isteğe bağlıdır ve yalnız takma adınla olur. Hesabını ve sunucudaki verilerini uygulamanın içinden silebilirsin.</p>
+      <p><a href="gizlilik.html">Gizlilik politikasını oku</a></p>
+    </div>
+    <div class="sss-ic">
+      <h2>Sık sorulanlar</h2>
+      <details>
+        <summary>Uygulama ücretsiz mi?</summary>
+        <p>Evet. Plan, Pomodoro, deneme takibi, soru takibi, rozetler ve hatırlatıcılar ücretsizdir. Ücretsiz sürümde küçük bir banner reklam görünür. YKS Pro ve kitap paketleri isteğe bağlı, tek seferlik alımlardır.</p>
+      </details>
+      <details>
+        <summary>Sadece TYT'ye hazırlanıyorum, işime yarar mı?</summary>
+        <p>Evet. Kurulumda "Sadece TYT" seçersen planında AYT görevi çıkmaz, geri sayım ve net endeksi yalnız TYT'ye göre hesaplanır. Önlisans hedefleyenler için TYT Paketi yeterlidir.</p>
+      </details>
+      <details>
+        <summary>Kitapları satın almadan görebilir miyim?</summary>
+        <p>Her kitabın kapağı, girişi, ilk konu anlatımı, o konunun testi ve çözümleri ücretsiz açıktır. Beğenirsen tek kitabı ya da alanına uygun paketi alırsın.</p>
+      </details>
+      <details>
+        <summary>Master Plan nedir?</summary>
+        <p>Her alan için hazırlanmış, yazdırılabilir çalışma programı ve takip sayfaları: sınav tanıtımı, hedef belirleme, başlangıç seviyesi değerlendirmesi, haftalık programlar ve net takip çizelgeleri. Paketlerin içindedir.</p>
+      </details>
+      <details>
+        <summary>Telefonumu değiştirirsem satın aldıklarım ne olur?</summary>
+        <p>Satın alımlar Google Play ya da App Store hesabına bağlıdır. Yeni telefonda Ayarlar'dan "Satın alımlarımı geri yükle" demen yeterli. Çalışma verilerini taşımak için uygulamadaki yedekleme özelliğini kullan.</p>
+      </details>
+      <details>
+        <summary>Uygulama ÖSYM ile bağlantılı mı?</summary>
+        <p>Hayır. YKS Yolculuğum bağımsız bir çalışma uygulamasıdır. Sınav tarihleri ÖSYM'nin duyurusuna göredir: TYT 19 Haziran 2027, AYT ve YDT 20 Haziran 2027. Uygulamadaki sıralama resmî sonuç değildir.</p>
+      </details>
+      <details>
+        <summary>Bir sorun yaşadım, kime yazayım?</summary>
+        <p>Uygulamada Ayarlar, Gizlilik ve destek bölümündeki "Bize yaz" düğmesini kullanabilir ya da <a href="gizlilik.html">gizlilik politikasındaki</a> e-posta adresine yazabilirsin.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- HİKÂYE 5 + İNDİR -->
+<section class="indir hikaye" id="indir" data-sahne="5">
+  <div class="kap indir-ic">
+    <p class="hikaye-zaman">Eylül, kampüste ilk gün</p>
+    <h2>Senin yolculuğun bugün başlar.</h2>
+    <p class="indir-alt">TYT'ye <strong data-geri-sayim="tyt">—</strong> gün var. Bugünün programı hazır.</p>
+    <div class="magaza-dugmeleri" data-magaza></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="alt">
+  <div class="kap alt-ic">
+    <div>
+      <p class="alt-marka"><img src="assets/ikon.png" alt="" width="28" height="28"> YKS Yolculuğum</p>
+      <p class="alt-not">YKS Yolculuğum bağımsız bir uygulamadır, ÖSYM ile bağlantısı yoktur. Sayfadaki hikâye temsilîdir; ekranlardaki isim ve hedefler örnektir.</p>
+    </div>
+    <nav aria-label="Alt menü" class="alt-menu">
+      <a href="https://apps.apple.com/tr/app/yks-yolculu%C4%9Fum/id6837981255" rel="noopener">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.yksyolculugum.yks_yolculugum" rel="noopener">Google Play</a>
+      <a href="gizlilik.html">Gizlilik politikası</a>
+      <a href="hesap-silme.html">Hesap ve veri silme</a>
+      <a href="gizlilik.html">Destek ve iletişim</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog class="kitap-pencere" aria-labelledby="pencere-baslik">
+  <div class="pencere-ic">
+    <div class="pencere-ust">
+      <div>
+        <h2 id="pencere-baslik" data-pencere-baslik></h2>
+        <p data-pencere-alt></p>
+      </div>
+      <button class="kapat" data-kapat aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+    </div>
+    <div data-pencere-kitap></div>
+    <div class="pencere-alt">
+      <p>Kitabın tamamı, çözümleri ve kaldığın sayfa uygulamanın Kitaplarım sekmesinde. İlk konu ücretsiz.</p>
+      <div class="magaza-dugmeleri" data-magaza></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/onizleme.js" defer></script>
+<script src="js/kitap.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
